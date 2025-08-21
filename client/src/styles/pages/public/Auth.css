@@ -1,0 +1,126 @@
+.auth-container {
+  min-height: calc(100vh - 64px - 70px);
+  /* Adjust for header and footer */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-lg);
+  background-color: #f5f5f5;
+}
+
+.auth-card {
+  max-width: 480px;
+  width: 100%;
+  padding: var(--spacing-xl);
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  animation: slideUp 0.5s ease;
+}
+
+.otp-card {
+  max-width: 500px;
+}
+
+.otp-form .ant-input {
+  letter-spacing: 2px;
+  font-size: 1.2em;
+  text-align: center;
+}
+
+.otp-resend-link {
+  display: block;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: var(--spacing-md);
+}
+
+.logo svg {
+  margin-right: var(--spacing-xs);
+}
+
+.login-form,
+.register-form {
+  margin-bottom: var(--spacing-md);
+}
+
+.form-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-password {
+  color: var(--primary-color);
+}
+
+.login-button,
+.register-button {
+  height: 48px;
+  font-size: 1rem;
+}
+
+.auth-alternatives {
+  width: 100%;
+}
+
+.google-button,
+.facebook-button,
+.apple-button {
+  height: 48px;
+  font-size: 1rem;
+}
+
+.auth-footer {
+  margin-top: var(--spacing-lg);
+  text-align: center;
+}
+
+.switch-auth-link {
+  font-weight: bold;
+  margin-left: var(--spacing-xs);
+}
+
+/* Specific styles for login and register cards */
+.login-card {
+  background: linear-gradient(to right bottom, white 50%, #f0f7ff 50%);
+}
+
+.register-card {
+  background: linear-gradient(to right bottom, #f0f7ff 50%, white 50%);
+}
+
+@media (max-width: 576px) {
+  .auth-card {
+    padding: var(--spacing-lg);
+  }
+
+  .form-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+  }
+}
+
+.ant-btn-primary.ant-btn-loading {
+  background-color: #1890ff !important;
+  opacity: 1 !important;
+}
+
+.ant-btn-loading-icon .anticon {
+  color: white !important;
+}

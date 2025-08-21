@@ -1,0 +1,221 @@
+.edit-study-set-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  gap: var(--spacing-md);
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.form-section {
+  margin-bottom: var(--spacing-lg);
+}
+
+.tags-container {
+  margin-bottom: var(--spacing-lg);
+}
+
+.tag-help-text {
+  margin-bottom: var(--spacing-sm);
+}
+
+.tags-input {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  min-height: 32px;
+}
+
+.my-tag-input .my-tag.ant-tag {
+  margin: 0;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background-color: #40a9ff;
+  border: 1px solid #d9d9d9;
+  color: #ffffff;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  max-width: 200px;
+  word-break: break-word;
+}
+
+.add-tag-button {
+  background-color: #40a9ff !important;
+  border: 1px dashed #d9d9d9;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #e6f7ff !important;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.tag-input {
+  width: 120px !important;
+  height: 28px;
+  border-radius: 6px;
+}
+
+.option-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-lg);
+}
+
+.option-label {
+  margin-right: var(--spacing-md);
+}
+
+.upload-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.flashcards-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.flashcard-edit-card {
+  margin-bottom: var(--spacing-md);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.card-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.card-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.term-side,
+.definition-side {
+  flex: 1;
+}
+
+.term-input,
+.definition-input {
+  margin: var(--spacing-xs) 0 var(--spacing-sm);
+}
+
+.input-actions {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.action-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-card-button {
+  margin-bottom: var(--spacing-lg);
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Animations */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.flashcard-edit-card {
+  animation: slideDown 0.3s ease-out;
+  animation-fill-mode: both;
+}
+
+.flashcard-edit-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.flashcard-edit-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.flashcard-edit-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.flashcard-edit-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+@media (min-width: 768px) {
+  .card-inputs {
+    flex-direction: row;
+  }
+
+  .term-side {
+    margin-right: var(--spacing-md);
+  }
+}
+
+.card-inputs .card-index {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 6px;
+  background: #1677ff;
+  color: #fff;
+  font-weight: 600;
+  line-height: 28px;
+  text-align: center;
+  user-select: none;
+  pointer-events: none;
+}

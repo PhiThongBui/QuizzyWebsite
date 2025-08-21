@@ -1,0 +1,420 @@
+/* Fullscreen Modal Styles */
+.bulk-import-modal.fullscreen-modal .ant-modal-content {
+  border-radius: 0;
+  height: 100vh;
+  max-height: none;
+}
+
+.bulk-import-modal.fullscreen-modal .ant-modal-header {
+  border-radius: 0;
+  padding: var(--spacing-lg) var(--spacing-xl);
+  background: linear-gradient(135deg, #1677ff 0%, #4096ff 100%);
+  color: white;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.bulk-import-modal.fullscreen-modal .ant-modal-header .ant-modal-title {
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.bulk-import-modal.fullscreen-modal .ant-modal-close {
+  color: white;
+}
+
+.bulk-import-modal.fullscreen-modal .ant-modal-close:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.bulk-import-modal.fullscreen-modal .ant-modal-body {
+  padding: var(--spacing-lg) var(--spacing-xl);
+  height: calc(100vh - 110px);
+  overflow-y: auto;
+}
+
+/* Regular Modal Styles */
+.bulk-import-modal .ant-modal-content {
+  border-radius: 12px;
+}
+
+.bulk-import-modal .ant-modal-header {
+  border-radius: 12px 12px 0 0;
+  padding: var(--spacing-lg) var(--spacing-xl);
+}
+
+.bulk-import-modal .ant-modal-body {
+  padding: var(--spacing-lg) var(--spacing-xl);
+}
+
+.import-tabs .ant-tabs-tab {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: 16px;
+  padding: 12px 24px;
+}
+
+.fullscreen-modal .import-tabs .ant-tabs-content-holder {
+  height: calc(100vh - 200px);
+  overflow-y: auto;
+}
+
+.fullscreen-modal .import-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--spacing-lg) 0;
+}
+
+.fullscreen-modal .template-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--spacing-lg) 0;
+}
+
+.import-section {
+  padding: var(--spacing-md) 0;
+}
+
+.upload-section {
+  margin-bottom: var(--spacing-md);
+  text-align: center;
+}
+
+.upload-file-btn {
+  background: #f0f7ff;
+  border: 1px dashed var(--primary-color);
+  color: var(--primary-color);
+  border-radius: 8px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  transition: all 0.3s ease;
+}
+
+.upload-file-btn:hover {
+  background: #e6f7ff;
+  border-color: #4338ca;
+  color: #4338ca;
+}
+
+.import-textarea {
+  margin: var(--spacing-md) 0;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+/* Fullscreen improvements */
+.fullscreen-modal .import-textarea {
+  min-height: 200px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.fullscreen-modal .preview-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: var(--spacing-md);
+  max-height: 500px;
+  overflow-y: auto;
+  padding: var(--spacing-sm);
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.fullscreen-modal .format-instructions {
+  max-width: 800px;
+  margin: 0 auto var(--spacing-lg) auto;
+}
+
+.import-textarea::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.separator-options {
+  margin: var(--spacing-lg) 0;
+  padding: var(--spacing-md);
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.separator-select .ant-select-selector {
+  border-radius: 6px;
+}
+
+.preview-section {
+  margin-top: var(--spacing-lg);
+}
+
+.preview-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-height: 300px;
+  overflow-y: auto;
+  padding: var(--spacing-sm);
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.preview-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative; /* Để làm mốc cho badge số thứ tự */
+  animation: slideInPreview 0.3s ease-out;
+  transition: all 0.3s ease;
+}
+
+.preview-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes slideInPreview {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Card index badge giống CreateStudySet */
+.preview-card .card-index {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #1677ff, #4096ff);
+  color: #fff;
+  font-weight: 600;
+  line-height: 28px;
+  text-align: center;
+  user-select: none;
+  z-index: 1;
+  font-size: 12px;
+  box-shadow: 0 2px 4px rgba(22, 119, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.preview-card:hover .card-index {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(22, 119, 255, 0.4);
+}
+
+.term-preview,
+.definition-preview {
+  padding: var(--spacing-sm);
+  padding-top: calc(var(--spacing-sm) + 20px); /* Thêm space cho badge số thứ tự */
+}
+
+.term-preview {
+  border-right: 1px solid #e5e7eb;
+}
+
+.preview-content {
+  margin-top: var(--spacing-xs);
+  padding: var(--spacing-sm);
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #e5e7eb;
+  min-height: 40px;
+  word-break: break-word;
+}
+
+.template-section {
+  padding: var(--spacing-md) 0;
+}
+
+.template-options {
+  margin: var(--spacing-lg) 0;
+}
+
+.template-card {
+  text-align: center;
+  padding: var(--spacing-lg);
+  height: 100%;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.template-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.template-icon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--spacing-md);
+  color: var(--primary-color);
+}
+
+.template-card .ant-typography {
+  margin-bottom: var(--spacing-sm);
+}
+
+.template-card .ant-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  height: 40px;
+  border-radius: 8px;
+}
+
+.template-instructions {
+  background: #f0f7ff;
+  padding: var(--spacing-lg);
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color);
+}
+
+.template-instructions h5 {
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-md);
+}
+
+.template-instructions ol {
+  margin: 0;
+  padding-left: var(--spacing-lg);
+}
+
+.template-instructions li {
+  margin-bottom: var(--spacing-sm);
+  line-height: 1.6;
+}
+
+.format-examples {
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.format-example {
+  margin-bottom: var(--spacing-md);
+}
+
+.format-example:last-child {
+  margin-bottom: 0;
+}
+
+.format-example pre {
+  background: white;
+  padding: var(--spacing-sm);
+  border-radius: 4px;
+  border: 1px solid #e5e7eb;
+  margin-top: var(--spacing-xs);
+  font-size: 12px;
+  color: #374151;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .bulk-import-modal {
+    margin: var(--spacing-md);
+  }
+
+  .bulk-import-modal .ant-modal-body {
+    padding: var(--spacing-md);
+  }
+
+  .separator-options {
+    flex-direction: column;
+  }
+
+  .separator-options .ant-col {
+    width: 100%;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .template-options .ant-col {
+    width: 100%;
+    margin-bottom: var(--spacing-md);
+  }
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Format Instructions Styles */
+.format-instructions {
+  border-left: 4px solid var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+.format-instructions:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+.format-instructions pre {
+  font-family: 'Courier New', monospace;
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 4px;
+  padding: 8px;
+  word-break: break-word;
+}
+
+/* Fullscreen modal footer */
+.fullscreen-modal .ant-modal-footer {
+  padding: var(--spacing-lg);
+  border-top: 1px solid #e5e7eb;
+  background: #ffffff;
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-md);
+}
+
+.fullscreen-modal .ant-modal-footer .ant-btn {
+  height: 42px;
+  padding: 0 24px;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.fullscreen-modal .ant-modal-footer .ant-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.fullscreen-modal .ant-modal-footer .ant-btn-primary:hover {
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.5);
+  transform: translateY(-1px);
+}
+
+.format-instructions code {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  color: #856404;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-weight: 600;
+}

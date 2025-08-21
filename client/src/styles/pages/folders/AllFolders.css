@@ -1,0 +1,83 @@
+.all-folders-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.folders-grid {
+  margin-top: var(--spacing-md);
+}
+
+.folder-card {
+  height: 100%;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  background: linear-gradient(135deg, #fff 0%, #f0f7ff 100%);
+}
+
+.folder-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.folder-meta {
+  margin-top: var(--spacing-md);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--text-secondary);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.folder-card {
+  animation: fadeSlideUp 0.4s ease-out;
+  animation-fill-mode: both;
+}
+
+.folder-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.folder-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.folder-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.folder-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.all-folders-container .ant-pagination .ant-pagination-item-active a {
+  color: white !important;
+}
+.all-folders-container .ant-pagination-item-active {
+  border-color: #1890ff !important;
+  background-color: #1890ff !important;
+}
+.all-folders-container .ant-pagination-item-active a {
+  color: white !important;
+}
+.all-folders-container .ant-pagination-item-active:hover {
+  border-color: #1890ff !important;
+  background-color: #1890ff !important;
+}
+.all-folders-container .ant-pagination-item-active:hover a {
+  color: white !important;
+}

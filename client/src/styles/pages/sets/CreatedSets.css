@@ -1,0 +1,114 @@
+.created-sets-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.sets-grid {
+  margin-top: var(--spacing-md);
+}
+
+.study-set-card {
+  height: 100%;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card-cover {
+  height: 160px;
+  overflow: hidden;
+  border-radius: var(--border-radius-base);
+  margin: calc(var(--spacing-md) * -1);
+  margin-bottom: var(--spacing-md);
+}
+
+.card-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.study-set-card:hover .card-cover img {
+  transform: scale(1.05);
+}
+
+.card-meta {
+  margin-top: var(--spacing-md);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tags {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.custom-tag.ant-tag {
+  margin: 0;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background-color: #40a9ff !important;
+  border: 1px solid #d9d9d9;
+  color: #ffffff;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  max-width: 200px;
+  word-break: break-word;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.study-set-card {
+  animation: fadeSlideUp 0.4s ease-out;
+  animation-fill-mode: both;
+}
+
+.study-set-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.study-set-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.study-set-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.study-set-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.created-sets-container .ant-pagination .ant-pagination-item-active a {
+  color: white !important;
+}
+.created-sets-container .ant-pagination-item-active {
+  border-color: #1890ff !important;
+  background-color: #1890ff !important;
+}
+.created-sets-container .ant-pagination-item-active a {
+  color: white !important;
+}
+.created-sets-container .ant-pagination-item-active:hover {
+  border-color: #1890ff !important;
+  background-color: #1890ff !important;
+}
+.created-sets-container .ant-pagination-item-active:hover a {
+  color: white !important;
+}

@@ -1,0 +1,55 @@
+.app-sidebar {
+  background-color: #fff;
+  box-shadow: 1px 0 0 rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding-top: var(--spacing-md);
+}
+
+.sidebar-menu {
+  flex: 1;
+  border-right: 0;
+}
+
+.ant-menu-item-selected {
+  background-color: #e6f7ff;
+}
+
+.ant-menu-item-icon,
+.ant-menu-submenu-title .ant-menu-item-icon {
+  color: var(--text-secondary);
+}
+
+.ant-menu-item-selected .ant-menu-item-icon,
+.ant-menu-submenu-selected .ant-menu-submenu-title .ant-menu-item-icon {
+  color: var(--primary-color);
+}
+
+.create-set-button-container {
+  padding: var(--spacing-md);
+  margin-top: auto;
+}
+
+.create-set-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+}
+
+/* Animation */
+.ant-menu-inline .ant-menu-item::after {
+  transition:
+    transform 0.3s cubic-bezier(0.645, 0.045, 0.355, 1),
+    opacity 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.ant-menu-inline .ant-menu-item:hover::after {
+  opacity: 1;
+  transform: scaleY(1);
+}

@@ -1,0 +1,29 @@
+/* CSS for Terms and Policies page */
+.terms-policies-container {
+  padding: 20px;
+}
+
+.terms-policies-card {
+  margin-bottom: 24px;
+}
+
+.terms-policies-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.terms-policies-actions {
+  display: flex;
+  align-items: center;
+}
+
+/* Table styling */
+.terms-policies-container .ant-table-tbody > tr:hover > td {
+  cursor: pointer;
+}
+
+.terms-policies-container .ant-table-row {
+  transition: all 0.3s;
+}

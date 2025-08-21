@@ -1,0 +1,179 @@
+.learn-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  gap: var(--spacing-md);
+}
+
+.progress-container .ant-progress {
+  flex: 1;
+}
+
+.learn-card {
+  margin-bottom: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.term-text {
+  margin-bottom: var(--spacing-lg);
+}
+
+.answer-options {
+  width: 100%;
+  margin-bottom: var(--spacing-lg);
+}
+
+.radio-space {
+  width: 100%;
+}
+
+.answer-option {
+  display: block;
+  margin-bottom: var(--spacing-md);
+  padding: var(--spacing-md);
+  border-radius: var(--border-radius-base);
+  border: 1px solid var(--border-color-base);
+  transition: all 0.3s ease;
+}
+
+.answer-option:hover {
+  background-color: #f5f5f5;
+}
+
+.ant-radio-wrapper-checked .answer-option {
+  background-color: #e6f7ff;
+  border-color: var(--primary-color);
+}
+
+.check-button,
+.next-button {
+  min-width: 120px;
+}
+
+/* Answer result styles */
+.answer-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius-base);
+}
+
+.answer-result.correct {
+  background-color: #f6ffed;
+}
+
+.answer-result.incorrect {
+  background-color: #fff2f0;
+}
+
+.result-icon {
+  margin-bottom: var(--spacing-md);
+}
+
+.answer-explanation {
+  margin-bottom: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background-color: #f5f5f5;
+  border-radius: var(--border-radius-base);
+}
+
+/* Confidence buttons */
+.confidence-buttons {
+  margin-bottom: var(--spacing-lg);
+  gap: var(--spacing-md);
+}
+
+.confidence-btn {
+  padding: var(--spacing-md);
+  height: auto;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.confidence-btn.low {
+  border-color: var(--error-color);
+}
+
+.confidence-btn.medium {
+  border-color: var(--warning-color);
+}
+
+.confidence-btn.high {
+  border-color: var(--success-color);
+}
+
+.confidence-btn.selected {
+  background-color: #e6f7ff;
+  border-color: var(--primary-color);
+}
+
+.confidence-btn.low.selected {
+  background-color: #fff2f0;
+}
+
+.confidence-btn.medium.selected {
+  background-color: #fffbe6;
+}
+
+.confidence-btn.high.selected {
+  background-color: #f6ffed;
+}
+
+.completion-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Căn giữa theo chiều ngang */
+  justify-content: center; /* Căn giữa theo chiều dọc (nếu muốn full trang) */
+  min-height: 300px; /* Tuỳ chỉnh chiều cao */
+  gap: 16px; /* Khoảng cách giữa các phần tử */
+}
+
+.completion-container .ant-btn {
+  margin-top: 16px; /* Cách trên 1 chút, tuỳ */
+}
+
+/* Animations */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.learn-card {
+  animation: fadeSlideIn 0.3s ease-out;
+}
+
+@keyframes resultAppear {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.answer-result {
+  animation: resultAppear 0.4s ease-out;
+}

@@ -1,0 +1,64 @@
+/* CSS for Admin Users List */
+.admin-users-list-container {
+  padding: 20px;
+}
+
+.users-list-card {
+  margin-bottom: 24px;
+}
+
+.users-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* On smaller screens, stack the header items */
+@media (max-width: 768px) {
+  .users-list-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .users-list-header .ant-space {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+.users-stats {
+  margin-bottom: 16px;
+}
+
+/* Table styling */
+.ant-table-tbody > tr.ant-table-row:hover > td {
+  background-color: #f0f7ff;
+}
+
+/* Avatar styling */
+.ant-avatar {
+  background-color: #1890ff;
+}
+
+/* Tag styling for roles */
+.ant-tag {
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Modal form styling */
+.ant-modal-body .ant-form-item {
+  margin-bottom: 16px;
+}
+
+.ant-form-item-label > label {
+  font-weight: 500;
+}
+
+/* Button styling */
+.ant-dropdown-menu {
+  min-width: 160px;
+}

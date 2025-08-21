@@ -1,0 +1,6 @@
+node_modules/
+dist/
+build/
+bin/
+src/pages/admin/common/Dashboard.jsx
+src/pages/admin/common/UserTable.jsx

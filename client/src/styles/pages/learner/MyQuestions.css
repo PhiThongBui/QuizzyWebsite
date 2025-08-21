@@ -1,0 +1,498 @@
+/* MyQuestions.css */
+.my-questions-container {
+  padding: 24px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.my-questions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  background: white;
+  padding: 16px 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.my-questions-header h2 {
+  margin: 0;
+  color: #1890ff;
+}
+
+.filters-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.filters-card .ant-card-body {
+  padding: 16px 24px;
+}
+
+/* Search bar styling - made shorter and more compact */
+.filters-card .ant-input-search {
+  max-width: 300px;
+}
+
+/* Custom styling for smaller search button */
+.filters-card .ant-input-search .ant-input-search-button {
+  min-width: 32px !important;
+  width: 32px !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.filters-card .ant-input-search .ant-btn {
+  height: 32px !important;
+  min-width: 32px !important;
+  width: 32px !important;
+  padding: 0 8px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.filters-card .ant-select {
+  min-width: 120px;
+}
+
+.filters-card .ant-btn {
+  min-width: 100px;
+}
+
+.questions-list-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.questions-list-card .ant-card-body {
+  padding: 24px;
+}
+
+.questions-list-card .ant-list-item {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 20px 0;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  margin: 0 -12px;
+  padding: 20px 12px;
+}
+
+.questions-list-card .ant-list-item:hover {
+  background-color: #fafafa;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.questions-list-card .ant-list-item:last-child {
+  border-bottom: none;
+}
+
+/* Question title styling */
+.questions-list-card .ant-list-item-meta-title {
+  margin-bottom: 8px;
+}
+
+.questions-list-card .ant-list-item-meta-title a {
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: block;
+  word-break: break-word;
+}
+
+.questions-list-card .ant-list-item-meta-title a:hover {
+  color: #40a9ff;
+}
+
+/* Question description/meta info styling */
+.questions-list-card .ant-list-item-meta-description {
+  margin-top: 8px;
+  color: #8c8c8c;
+}
+
+.questions-list-card .ant-list-item-meta-description .ant-typography {
+  font-size: 13px;
+}
+
+/* Action buttons styling */
+.questions-list-card .ant-list-item-action {
+  margin-left: 16px;
+}
+
+.questions-list-card .ant-list-item-action li {
+  padding: 0 8px;
+}
+
+.questions-list-card .ant-list-item-action .ant-btn {
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.questions-list-card .ant-list-item-action .ant-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Status badges styling */
+.ant-badge-status-text {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.ant-badge-status-error .ant-badge-status-dot {
+  background-color: #ff4d4f;
+}
+
+.ant-badge-status-processing .ant-badge-status-dot {
+  background-color: #1890ff;
+}
+
+.ant-badge-status-success .ant-badge-status-dot {
+  background-color: #52c41a;
+}
+
+/* Priority tags styling */
+.ant-tag {
+  font-weight: 500;
+  border: none;
+  color: white;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* Priority indicator dot */
+.priority-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+/* Search and filter controls styling */
+.ant-input-search .ant-input-search-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 6px 6px 0;
+}
+
+.ant-select-selector {
+  border-radius: 6px !important;
+  transition: all 0.3s ease;
+}
+
+.ant-select-selector:hover {
+  border-color: #40a9ff;
+}
+
+.ant-input {
+  border-radius: 6px !important;
+  transition: all 0.3s ease;
+}
+
+.ant-input:hover {
+  border-color: #40a9ff;
+}
+
+.ant-btn {
+  border-radius: 6px !important;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.ant-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.ant-btn-primary {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  border: none;
+}
+
+.ant-btn-primary:hover {
+  background: linear-gradient(135deg, #40a9ff 0%, #1890ff 100%);
+}
+
+/* Empty state styling */
+.ant-empty {
+  padding: 60px 0;
+}
+
+.ant-empty-description {
+  color: #8c8c8c;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.ant-empty .ant-btn {
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.2);
+}
+
+/* Pagination styling - UPDATED */
+.ant-pagination {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.ant-pagination-item {
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  background-color: white;
+  border: 1px solid #d9d9d9;
+}
+
+.ant-pagination-item a {
+  color: #000000 !important; /* Màu đen cho text */
+}
+
+.ant-pagination-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-color: #d9d9d9 !important;
+  background-color: #f5f5f5 !important; /* Màu xám nhạt khi hover */
+}
+
+.ant-pagination-item:hover a {
+  color: #000000 !important; /* Giữ màu đen khi hover */
+}
+
+.ant-pagination-item-active {
+  border-color: #1890ff !important;
+  background-color: white !important; /* Màu trắng thay vì xanh */
+}
+
+.ant-pagination-item-active a {
+  color: #1890ff !important; /* Màu xanh cho text của item active */
+  font-weight: 500;
+}
+
+.ant-pagination-item-active:hover {
+  background-color: white !important; /* Giữ màu trắng khi hover item active */
+}
+
+.ant-pagination-item-active:hover a {
+  color: #1890ff !important; /* Giữ màu xanh cho text khi hover item active */
+}
+
+.ant-pagination-prev,
+.ant-pagination-next,
+.ant-pagination-jump-prev,
+.ant-pagination-jump-next {
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+
+.ant-pagination-prev:hover,
+.ant-pagination-next:hover,
+.ant-pagination-jump-prev:hover,
+.ant-pagination-jump-next:hover {
+  transform: translateY(-1px);
+  background-color: #f5f5f5 !important; /* Màu xám nhạt khi hover */
+  border-color: #d9d9d9 !important;
+}
+
+.ant-pagination-prev button,
+.ant-pagination-next button,
+.ant-pagination-jump-prev button,
+.ant-pagination-jump-next button {
+  color: #000000 !important; /* Màu đen cho các nút điều hướng */
+}
+
+.ant-pagination-prev:hover button,
+.ant-pagination-next:hover button,
+.ant-pagination-jump-prev:hover button,
+.ant-pagination-jump-next:hover button {
+  color: #000000 !important; /* Giữ màu đen khi hover */
+}
+
+/* Loading state */
+.ant-spin-nested-loading > .ant-spin-container {
+  min-height: 200px;
+}
+
+.ant-spin-dot-item {
+  background-color: #1890ff;
+}
+
+/* Cards animations */
+.questions-list-card .ant-list-item {
+  animation: slideInUp 0.4s ease-out;
+  animation-fill-mode: both;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Staggered animation for list items */
+.questions-list-card .ant-list-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.questions-list-card .ant-list-item:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.questions-list-card .ant-list-item:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.questions-list-card .ant-list-item:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.questions-list-card .ant-list-item:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .my-questions-container {
+    padding: 16px;
+  }
+
+  .my-questions-header {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+    padding: 16px;
+  }
+
+  .my-questions-header h2 {
+    margin-bottom: 0;
+  }
+
+  .filters-card .ant-card-body {
+    padding: 16px;
+  }
+
+  .filters-card .ant-input-search {
+    max-width: 100%;
+  }
+
+  .questions-list-card .ant-card-body {
+    padding: 16px;
+  }
+
+  .questions-list-card .ant-list-item {
+    padding: 16px 8px;
+    margin: 0 -8px;
+  }
+
+  .questions-list-card .ant-list-item-action {
+    margin-left: 0;
+    margin-top: 12px;
+  }
+
+  .questions-list-card .ant-list-item-meta-title a {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .my-questions-header {
+    padding: 12px 16px;
+  }
+
+  .filters-card .ant-card-body {
+    padding: 12px 16px;
+  }
+
+  .questions-list-card .ant-card-body {
+    padding: 12px 16px;
+  }
+
+  .questions-list-card .ant-list-item:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  /* Stack filter controls vertically on very small screens */
+  .filters-card .ant-row {
+    flex-direction: column;
+  }
+
+  .filters-card .ant-col {
+    width: 100% !important;
+    margin-bottom: 8px;
+  }
+
+  .filters-card .ant-col:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* Custom scrollbar for better UX */
+.questions-list-card {
+  max-height: calc(100vh - 250px);
+  overflow-y: auto;
+}
+
+.questions-list-card::-webkit-scrollbar {
+  width: 6px;
+}
+
+.questions-list-card::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.questions-list-card::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c1c1c1 0%, #a8a8a8 100%);
+  border-radius: 3px;
+}
+
+.questions-list-card::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #a8a8a8 0%, #8c8c8c 100%);
+}
+
+/* Focus states for accessibility */
+.ant-btn:focus,
+.ant-input:focus,
+.ant-select-selector:focus {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+/* Loading skeleton effect */
+.ant-spin-nested-loading .ant-spin-blur {
+  opacity: 0.5;
+  filter: blur(0.5px);
+  transition: all 0.3s ease;
+}
+
+/* Enhanced hover effects */
+.questions-list-card .ant-list-item:hover .priority-dot {
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+}
+
+.questions-list-card .ant-list-item:hover .ant-tag {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}

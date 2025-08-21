@@ -1,0 +1,318 @@
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease;
+}
+
+.dashboard-header {
+  margin-bottom: var(--spacing-xl);
+}
+
+.user-welcome {
+  margin-bottom: var(--spacing-md);
+}
+
+.study-progress-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.progress-card {
+  height: 100%;
+}
+
+.progress-stats {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-md) 0;
+  gap: var(--spacing-lg);
+}
+
+.progress-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.content-tabs-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.dashboard-tabs .ant-tabs-tab {
+  padding: var(--spacing-md) var(--spacing-lg);
+}
+
+.dashboard-tabs .ant-tabs-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.study-set-card,
+.folder-card,
+.create-folder-card {
+  height: 100%;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.study-set-card:hover,
+.folder-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-cover-image {
+  height: 120px;
+  overflow: hidden;
+}
+
+.card-cover-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.study-set-card:hover .card-cover-image img {
+  transform: scale(1.05);
+}
+
+.set-description,
+.folder-description {
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-md);
+}
+
+.set-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-sm);
+}
+
+.set-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+}
+
+.set-tags .ant-tag {
+  padding: 4px 8px;
+  font-size: 13px;
+  border-radius: 4px;
+  color: #ffffff;
+  background-color: #40a9ff;
+  border: 1px solid #d9d9d9;
+  max-width: 100%;
+  word-break: break-word;
+}
+
+.cards-count {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.sets-count {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.set-progress {
+  margin-top: var(--spacing-md);
+}
+
+.folder-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-md);
+}
+
+.folder-preview {
+  margin-top: var(--spacing-md);
+}
+
+.preview-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-xs);
+}
+
+.create-folder-card {
+  cursor: pointer;
+  background-color: #f7f9fc;
+  border: 2px dashed var(--border-color-base);
+}
+
+.create-folder-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: var(--spacing-md);
+  color: var(--text-secondary);
+}
+
+.create-folder-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.study-set-link,
+.folder-link {
+  display: block;
+  height: 100%;
+}
+
+.pa-custom-tag {
+  margin: 0 !important;
+  padding: 3px 10px !important;
+  border-radius: 4px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  background-color: white !important;
+  background: white !important;
+  border-width: 1px !important;
+  border-style: solid !important;
+  display: inline-block !important;
+  line-height: 1.2 !important;
+  transition: all 0.2s ease !important;
+  width: auto !important; /* Width theo content */
+  white-space: nowrap !important; /* Không wrap text */
+  text-transform: uppercase !important; /* Chữ hoa */
+}
+
+/* Hover effect */
+.pa-custom-tag:hover {
+  opacity: 0.8 !important;
+  transform: scale(1.02) !important;
+}
+
+/* Category-specific classes với prefix pa- (Popular Articles) */
+.pa-tag-account {
+  color: #ff8a52 !important;
+  border-color: #ff8a52 !important;
+  background-color: white !important;
+}
+
+.pa-tag-learning-sets {
+  color: #3ccfcf !important;
+  border-color: #3ccfcf !important;
+  background-color: white !important;
+}
+
+.pa-tag-study-modes {
+  color: #4257b2 !important;
+  border-color: #4257b2 !important;
+  background-color: white !important;
+}
+
+.pa-tag-search-discover {
+  color: #ffcd1f !important;
+  border-color: #ffcd1f !important;
+  background-color: white !important;
+}
+
+.pa-tag-collaboration-sharing {
+  color: #34c759 !important;
+  border-color: #34c759 !important;
+  background-color: white !important;
+}
+
+.pa-tag-general-support {
+  color: #ff6b81 !important;
+  border-color: #ff6b81 !important;
+  background-color: white !important;
+}
+
+.pa-tag-default {
+  color: #999999 !important;
+  border-color: #999999 !important;
+  background-color: white !important;
+}
+
+/* Alternative approach - sử dụng data attributes */
+.pa-custom-tag[data-category='account'] {
+  color: #ff8a52 !important;
+  border-color: #ff8a52 !important;
+}
+
+.pa-custom-tag[data-category='learning-sets'] {
+  color: #3ccfcf !important;
+  border-color: #3ccfcf !important;
+}
+
+.pa-custom-tag[data-category='study-modes'] {
+  color: #4257b2 !important;
+  border-color: #4257b2 !important;
+}
+
+.pa-custom-tag[data-category='search-discover'] {
+  color: #ffcd1f !important;
+  border-color: #ffcd1f !important;
+}
+
+.pa-custom-tag[data-category='collaboration-sharing'] {
+  color: #34c759 !important;
+  border-color: #34c759 !important;
+}
+
+.pa-custom-tag[data-category='general-support'] {
+  color: #ff6b81 !important;
+  border-color: #ff6b81 !important;
+}
+
+.pa-custom-tag[data-category='default'] {
+  color: #999999 !important;
+  border-color: #999999 !important;
+}
+
+/* Animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.study-set-card,
+.folder-card,
+.progress-card {
+  animation: fadeSlideUp 0.4s ease-out;
+  animation-fill-mode: both;
+}
+
+.study-set-card:nth-child(1),
+.folder-card:nth-child(1),
+.progress-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.study-set-card:nth-child(2),
+.folder-card:nth-child(2),
+.progress-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.study-set-card:nth-child(3),
+.folder-card:nth-child(3),
+.progress-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.study-set-card:nth-child(4),
+.folder-card:nth-child(4),
+.progress-card:nth-child(4) {
+  animation-delay: 0.4s;
+}

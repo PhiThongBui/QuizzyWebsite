@@ -1,0 +1,43 @@
+/* CSS for Terms and Policies Detail page */
+.terms-policies-detail-container {
+  padding: 20px;
+}
+
+.terms-policies-detail-card {
+  margin-bottom: 24px;
+}
+
+.terms-policies-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.terms-policies-detail-info {
+  margin-bottom: 24px;
+}
+
+.terms-policies-detail-content {
+  margin-bottom: 114px;
+}
+
+.markdown-content {
+  background-color: #f8f8f8;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+}
+
+.terms-policies-detail-history {
+  margin-top: 24px;
+}
+
+.terms-policies-detail-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  gap: 16px;
+}

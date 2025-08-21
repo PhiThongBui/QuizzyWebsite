@@ -1,0 +1,144 @@
+.app-header {
+  padding: 0 var(--spacing-md);
+  background-color: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-right: var(--spacing-md);
+}
+
+.logo svg {
+  margin-right: var(--spacing-xs);
+}
+
+.logo-text {
+  display: none;
+}
+
+.search-container {
+  flex: 1;
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.search-container.visible {
+  max-width: 100%;
+  opacity: 1;
+  margin: 0 var(--spacing-md);
+}
+
+.search-input {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 3%;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.search-icon-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.username-text {
+  display: none;
+}
+
+.avatar-username-wrapper .ellipsis-text {
+  max-width: 150px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-dropdown {
+  cursor: pointer;
+  padding: var(--spacing-xs) 15px;
+  border-radius: var(--border-radius-base);
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.avatar-username-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.user-avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-dropdown:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.create-button span:last-child {
+  display: none;
+}
+
+/* Media Queries */
+@media (min-width: 576px) {
+  .app-header {
+    padding: 0 var(--spacing-lg);
+  }
+
+  .logo-text {
+    display: inline;
+  }
+
+  .create-button span:last-child {
+    display: inline;
+  }
+}
+
+@media (min-width: 768px) {
+  .search-container {
+    max-width: 500px;
+    opacity: 1;
+    margin: 0 var(--spacing-lg);
+  }
+
+  .search-icon-button {
+    display: none;
+  }
+
+  .username-text {
+    display: inline-block;
+    margin-left: var(--spacing-xs);
+    vertical-align: middle;
+  }
+}
+
+.search-input .ant-input-search-button {
+  border-bottom-left-radius: 0 !important;
+  border-top-left-radius: 0 !important;
+}

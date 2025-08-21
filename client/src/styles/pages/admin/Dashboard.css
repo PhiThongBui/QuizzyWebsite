@@ -1,0 +1,50 @@
+/* CSS for Admin Dashboard */
+.admin-dashboard-container {
+  padding: 20px;
+}
+
+.admin-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.stats-row {
+  margin-bottom: 24px;
+}
+
+.charts-row {
+  margin-bottom: 24px;
+}
+
+.chart-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-card .ant-card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.kpi-card .ant-statistic {
+  margin-bottom: 8px;
+}
+
+.users-table-card {
+  margin-top: 20px;
+}
+
+/* Hover effects for table rows */
+.ant-table-tbody > tr.ant-table-row:hover > td {
+  background-color: #f0f7ff;
+}
+
+/* Styling for chart tooltips */
+canvas {
+  max-width: 100%;
+}

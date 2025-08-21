@@ -1,0 +1,263 @@
+.test-config-modal .ant-modal-content {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.test-config-modal .ant-modal-header {
+  display: none;
+}
+
+.test-config-modal .ant-modal-body {
+  padding: 0;
+}
+
+.test-config-modal .ant-modal-close {
+  color: rgba(0, 0, 0, 0.65);
+  top: 16px;
+  right: 16px;
+}
+
+.test-config-modal .ant-modal-close:hover {
+  color: #000;
+}
+
+.test-config-modal .test-config-content {
+  padding: var(--spacing-xl);
+  color: #000;
+}
+
+.test-config-modal .modal-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.test-config-modal .header-icon {
+  width: 48px;
+  height: 48px;
+  background: #3498db;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.test-config-modal .header-text {
+  flex: 1;
+}
+
+.test-config-modal .study-set-code {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 14px;
+  display: block;
+  margin-bottom: var(--spacing-xs);
+}
+
+.test-config-modal .modal-title {
+  color: #000 !important;
+  margin: 0 !important;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Configuration Sections */
+.test-config-modal .config-sections {
+  margin-bottom: var(--spacing-xl);
+}
+
+.test-config-modal .config-section {
+  margin-bottom: var(--spacing-lg);
+}
+
+.test-config-modal .section-header {
+  margin-bottom: var(--spacing-md);
+}
+
+.test-config-modal .section-label {
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  display: block;
+}
+
+.test-config-modal .question-count-input {
+  width: 100px;
+  background: #f2f2f2;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.test-config-modal .question-count-input .ant-input {
+  background: transparent;
+  color: #000;
+  border: none;
+}
+
+.test-config-modal .question-count-input:hover {
+  background: #eaeaea;
+  border-color: #bbb;
+}
+
+.test-config-modal .question-count-input:focus,
+.test-config-modal .question-count-input:focus-within {
+  background: #eaeaea !important;
+  border-color: #3498db !important;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.test-config-modal .question-count-input .ant-input:focus {
+  box-shadow: none;
+}
+
+/* Answer with Select */
+.test-config-modal .answer-with-select {
+  width: 200px;
+}
+
+.test-config-modal .answer-with-select .ant-select-selector {
+  background: #f2f2f2 !important;
+  border: 1px solid #ccc !important;
+  border-radius: 8px;
+  color: #000;
+}
+
+.test-config-modal .answer-with-select .ant-select-selection-item {
+  color: #000 !important;
+}
+
+.test-config-modal .answer-with-select .ant-select-arrow {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.test-config-modal .answer-with-select:hover .ant-select-selector {
+  border-color: #bbb !important;
+}
+
+/* Question types section */
+.test-config-modal .question-types-section {
+  margin-top: var(--spacing-xl);
+}
+
+.test-config-modal .question-type-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md) 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.test-config-modal .question-type-item:last-child {
+  border-bottom: none;
+}
+
+.test-config-modal .question-type-label {
+  color: #000;
+  font-size: 16px;
+}
+
+.test-config-modal .question-type-switch .ant-switch {
+  background: #ccc;
+}
+
+.test-config-modal .question-type-switch .ant-switch-checked {
+  background: #3498db;
+}
+
+.test-config-modal .question-type-switch .ant-switch:focus {
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.test-config-modal .modal-footer {
+  text-align: center;
+}
+
+.test-config-modal .start-test-button {
+  background: #3498db;
+  border-color: #3498db;
+  border-radius: 12px;
+  height: 48px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+  color: #fff;
+}
+
+.test-config-modal .start-test-button:hover:not(:disabled) {
+  background: #2980b9;
+  border-color: #2980b9;
+}
+
+.test-config-modal .start-test-button:disabled {
+  background: #ccc;
+  border-color: #ccc;
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.test-config-modal .warning-text {
+  color: rgba(0, 0, 0, 0.6) !important;
+  font-size: 14px;
+}
+
+/* Utility class for text input background */
+.test-config-modal .text-background {
+  background-color: #f2f2f2;
+  color: #000;
+  border-color: #ccc;
+}
+
+.test-config-modal .text-background:hover {
+  background-color: #eaeaea;
+  border-color: #bbb;
+}
+
+.test-config-modal .text-background:focus,
+.test-config-modal .text-background:focus-within {
+  background-color: #eaeaea !important;
+  border-color: #3498db !important;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+/* Dropdown */
+.test-config-modal-dropdown.ant-select-dropdown {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.test-config-modal-dropdown .ant-select-item {
+  color: #000;
+}
+
+.test-config-modal-dropdown .ant-select-item:hover {
+  background: #f0f0f0;
+}
+
+.test-config-modal-dropdown .ant-select-item-option-selected {
+  background: #3498db;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .test-config-modal {
+    margin: var(--spacing-md);
+  }
+
+  .test-config-modal .test-config-content {
+    padding: var(--spacing-lg);
+  }
+
+  .test-config-modal .modal-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .test-config-modal .question-count-input,
+  .test-config-modal .answer-with-select {
+    width: 100%;
+  }
+}

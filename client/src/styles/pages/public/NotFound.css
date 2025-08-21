@@ -1,0 +1,405 @@
+.main-content .notfound-page-container {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.notfound-page-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #ffffff, #eff6ff, #eef2ff);
+  position: relative;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+.notfound-background-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+}
+
+.notfound-grid-pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  animation: notfound-grid-drift 30s linear infinite;
+}
+
+.notfound-floating-element {
+  position: absolute;
+  opacity: 0.2;
+}
+
+.notfound-animate-float {
+  animation: notfound-float-gentle 6s ease-in-out infinite;
+}
+
+.notfound-main-content {
+  position: relative;
+  z-index: 10;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.notfound-error-section {
+  text-align: center;
+}
+
+.notfound-interactive-404 {
+  position: relative;
+  cursor: pointer;
+}
+
+.notfound-interactive-404:hover .notfound-error-text {
+  transform: scale(1.05);
+}
+
+.notfound-error-text {
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  user-select: none;
+  transition: transform 0.5s ease;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .notfound-error-text {
+    font-size: 96px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .notfound-error-text {
+    font-size: 170px;
+  }
+}
+
+.notfound-gradient-text {
+  background: linear-gradient(to right, #2563eb, #4f46e5, #2563eb);
+  background-size: 200% 200%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: notfound-gradient-shift 4s ease-in-out infinite;
+}
+
+.notfound-click-counter {
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+  color: white;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  animation: notfound-bounce-soft 2s ease-in-out infinite;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.notfound-message-section {
+  text-align: center;
+  max-width: 672px;
+  margin: 0 auto 48px;
+}
+
+.notfound-message-box {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(4px);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 30vh;
+}
+
+.notfound-message-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1e293b;
+  margin-top: 0;
+}
+
+@media (min-width: 768px) {
+  .notfound-message-title {
+    font-size: 36px;
+  }
+}
+
+.notfound-message-text {
+  font-size: 20px;
+  color: #475569;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.notfound-action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+@media (min-width: 640px) {
+  .notfound-action-buttons {
+    flex-direction: row;
+  }
+}
+
+.notfound-primary-button {
+  background: linear-gradient(to right, #2563eb, #4f46e5);
+  color: white;
+  font-weight: 600;
+  padding: 16px 32px;
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 200px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.notfound-primary-button:hover {
+  background: linear-gradient(to right, #1d4ed8, #4338ca);
+  transform: scale(1.05);
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+}
+
+.notfound-primary-button:hover .notfound-button-icon {
+  transform: rotate(12deg);
+}
+
+.notfound-secondary-button {
+  background: white;
+  color: #1e293b;
+  font-weight: 600;
+  padding: 16px 32px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 200px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.notfound-secondary-button:hover {
+  background: #f8fafc;
+  border-color: #bfdbfe;
+  transform: scale(1.05);
+}
+
+.notfound-secondary-button:hover .notfound-button-icon {
+  transform: scale(1.1);
+}
+
+.notfound-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.notfound-quick-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(4px);
+  color: #1e293b;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.notfound-quick-action:hover {
+  background: white;
+  border-color: #bfdbfe;
+  transform: scale(1.05);
+}
+
+.notfound-quick-action:hover .notfound-action-icon {
+  transform: translateX(-4px);
+}
+
+.notfound-quick-action:nth-child(2):hover .notfound-action-icon {
+  transform: rotate(180deg);
+}
+
+.notfound-quick-action:nth-child(3):hover .notfound-action-icon {
+  transform: scale(1.1);
+}
+
+.notfound-decorative-elements {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.notfound-decorative-circle {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(24px);
+  animation: notfound-pulse-gentle 4s ease-in-out infinite;
+}
+
+/* Animations cho trang 404 */
+@keyframes notfound-grid-drift {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(40px, 40px);
+  }
+}
+
+@keyframes notfound-gradient-shift {
+  0%,
+  100% {
+    background-position: left center;
+  }
+  50% {
+    background-position: right center;
+  }
+}
+
+@keyframes notfound-float-gentle {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-10px) rotate(5deg);
+  }
+  66% {
+    transform: translateY(5px) rotate(-5deg);
+  }
+}
+
+@keyframes notfound-pulse-gentle {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes notfound-bounce-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Responsive cho trang 404 */
+@media (max-width: 768px) {
+  .notfound-grid-pattern {
+    background-size: 30px 30px;
+  }
+
+  .notfound-animate-float {
+    animation-duration: 4s;
+  }
+
+  .notfound-message-text {
+    font-size: 18px;
+  }
+
+  .notfound-action-buttons {
+    width: 100%;
+  }
+
+  .notfound-primary-button,
+  .notfound-secondary-button {
+    width: 100%;
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .notfound-error-text {
+    font-size: 48px;
+  }
+
+  .notfound-message-title {
+    font-size: 24px;
+  }
+
+  .notfound-message-text {
+    font-size: 16px;
+  }
+
+  .notfound-main-content {
+    padding: 16px;
+  }
+
+  .notfound-message-box {
+    padding: 24px;
+    height: 20vh;
+  }
+}
+
+/* Accessibility cho trang 404 */
+@media (prefers-reduced-motion: reduce) {
+  .notfound-grid-pattern,
+  .notfound-animate-float,
+  .notfound-gradient-text,
+  .notfound-click-counter,
+  .notfound-decorative-circle {
+    animation: none !important;
+  }
+
+  .notfound-primary-button,
+  .notfound-secondary-button,
+  .notfound-quick-action,
+  .notfound-interactive-404 {
+    transition: none !important;
+  }
+
+  .notfound-gradient-text {
+    background: linear-gradient(45deg, #2563eb, #4f46e5);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+}
+.ant-layout-content.main-content:has(.notfound-page-container) {
+  padding: 0 !important;
+  background: none !important;
+}

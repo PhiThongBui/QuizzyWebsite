@@ -1,0 +1,131 @@
+.match-game-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+}
+
+.match-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.match-stats {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.timer {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: 1.2rem;
+  padding: var(--spacing-xs) var(--spacing-md);
+  background-color: #f0f0f0;
+  border-radius: var(--border-radius-base);
+}
+
+.restart-button {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.match-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+}
+
+.match-card {
+  height: 120px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.match-card:not(.selected):not(.matched):hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.match-card.selected {
+  border-color: var(--primary-color);
+  background-color: #e6f7ff;
+}
+
+.match-card.matched {
+  border-color: var(--success-color);
+  background-color: #f6ffed;
+  cursor: default;
+}
+
+.card-content {
+  padding: var(--spacing-sm);
+  word-break: break-word;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Animations */
+@keyframes cardFlip {
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  100% {
+    transform: rotateY(180deg);
+  }
+}
+
+@keyframes cardReveal {
+  0% {
+    transform: rotateY(180deg);
+  }
+
+  100% {
+    transform: rotateY(0deg);
+  }
+}
+
+.match-card.selected {
+  animation: cardReveal 0.3s forwards;
+}
+
+.match-card.matched {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(82, 196, 26, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(82, 196, 26, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(82, 196, 26, 0);
+  }
+}
+
+@media (max-width: 768px) {
+  .match-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .match-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

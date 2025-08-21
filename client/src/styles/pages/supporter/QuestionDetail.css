@@ -1,0 +1,382 @@
+/* Question Detail Page Styles */
+.question-detail-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  animation: fadeIn 0.5s ease;
+}
+
+.question-detail-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.question-detail-header .ant-typography {
+  color: #1a1a1a;
+}
+
+/* Question Info Card */
+.question-info-card {
+  margin-bottom: 24px;
+  animation: fadeSlideUp 0.4s ease-out;
+}
+
+.question-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.question-title-section {
+  flex: 1;
+}
+
+.question-title-section .ant-typography {
+  margin-bottom: 8px;
+}
+
+.question-content {
+  margin: 24px 0;
+}
+
+.question-content .ant-typography {
+  margin-bottom: 12px;
+}
+
+.question-content .ant-typography p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 4px solid #1890ff;
+}
+
+/* User Info Section */
+.user-info-section {
+  background-color: #fafafa;
+  padding: 16px;
+  border-radius: 8px;
+  margin: 24px 0;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.user-details {
+  flex: 1;
+}
+
+.user-details .ant-typography {
+  margin: 0;
+}
+
+/* Responses Section */
+.responses-section {
+  margin: 24px 0;
+}
+
+.responses-section .ant-timeline {
+  margin-top: 16px;
+}
+
+.response-header {
+  margin-bottom: 8px;
+}
+
+.response-content {
+  background-color: #f0f2f5;
+  padding: 12px;
+  border-radius: 6px;
+  margin-left: 24px;
+}
+
+.response-content .ant-typography {
+  margin: 0;
+  color: #333;
+}
+
+/* Response Form */
+.response-form-section {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+}
+
+.response-form-section .ant-form-item-label {
+  font-weight: 600;
+}
+
+.response-form-section .ant-input {
+  border-radius: 6px;
+}
+
+/* Quick Actions Card */
+.quick-actions-card {
+  position: sticky;
+  top: 20px;
+  animation: fadeSlideUp 0.4s ease-out;
+  animation-delay: 0.2s;
+  animation-fill-mode: both;
+}
+
+.quick-actions-card .ant-btn {
+  margin-bottom: 8px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.quick-actions-card .ant-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.quick-actions-card .ant-btn:last-child {
+  margin-bottom: 0;
+}
+
+/* Detail Items */
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.detail-item:last-child {
+  border-bottom: none;
+}
+
+.detail-item .ant-typography {
+  margin: 0;
+}
+
+.detail-item .ant-tag {
+  margin: 0;
+}
+
+/* Status Badges */
+.ant-badge-status-error {
+  color: #ff4d4f;
+}
+
+.ant-badge-status-processing {
+  color: #1890ff;
+}
+
+.ant-badge-status-success {
+  color: #52c41a;
+}
+
+/* Priority Tags */
+.ant-tag {
+  font-weight: 500;
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+/* Timeline customization */
+.ant-timeline-item-head {
+  background-color: #fff;
+  border: 2px solid #1890ff;
+}
+
+.ant-timeline-item-content {
+  padding-left: 16px;
+}
+
+/* Modal Styles */
+.ant-modal-header {
+  border-radius: 8px 8px 0 0;
+}
+
+.ant-modal-body {
+  padding: 24px;
+}
+
+.ant-modal-footer {
+  border-radius: 0 0 8px 8px;
+}
+
+/* Form Styles */
+.ant-form-item-label > label {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-select-selector {
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.ant-input:focus,
+.ant-input-affix-wrapper:focus,
+.ant-select-focused .ant-select-selector {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+/* Button Styles */
+.ant-btn {
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.ant-btn-primary {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  border: none;
+}
+
+.ant-btn-primary:hover,
+.ant-btn-primary:focus {
+  background: linear-gradient(135deg, #096dd9 0%, #0050b3 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+}
+
+/* Card Styles */
+.ant-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.ant-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.ant-card-head {
+  border-radius: 8px 8px 0 0;
+  background-color: #fafafa;
+}
+
+.ant-card-head-title {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .question-detail-container {
+    padding: 16px;
+  }
+
+  .question-detail-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .question-detail-header .ant-typography {
+    font-size: 20px;
+  }
+
+  .question-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .user-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .detail-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .quick-actions-card {
+    position: static;
+    margin-top: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .question-detail-header {
+    gap: 8px;
+  }
+
+  .question-detail-header .ant-space {
+    width: 100%;
+  }
+
+  .question-detail-header .ant-btn {
+    flex: 1;
+  }
+
+  .response-form-section {
+    padding: 16px;
+  }
+}
+
+/* Loading States */
+.ant-spin-container {
+  min-height: 400px;
+}
+
+/* Alert Styles */
+.ant-alert {
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+/* Copy Text Styles */
+.ant-typography-copy {
+  margin-left: 8px;
+}
+
+.ant-typography-copy-success {
+  color: #52c41a;
+}
+
+/* Hover Effects */
+.question-info-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.quick-actions-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
